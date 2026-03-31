@@ -1,0 +1,22 @@
+.btn-purple{
+	background-color: #26CCC2;
+	padding: 10px 15px;
+	border-radius: 4px;
+	color: white;
+}
+
+.btn-primary{
+	background-color: #FF0087;
+	color: #26CCC2;
+	padding: 12px 24px;
+	border-radius: 6px;
+	text-decoration: none;
+	display: inline-block;
+	size: 16px
+}
+.btn-primary:hover{
+	background-color: #26CCC2;
+	color: #FF0087;
+	box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+	transition: all 0.3s ease;
+}

@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Xanh+Mono:ital@0;1&display=swap");
+
+@import url("componements/container.css");
+@import url("componements/avatar.css");
+@import url("componements/button.css");
+@import url("componements/banner.css");
+@import url("componements/card.css");
+
+body {
+	font-family: "Poppins", sans-sherif;
+	font-weight: 400;
+	font-style:normal;
+	margin: 0;
+	font-size: 20px;
+}
+
+h1,h2,h3{
+	font-family: "Xhan Mono", monospace;
+	font-weight: 400;
+	font-style: normal;
+}
+h1{
+	font-size:48px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	color: #03AED2;
+}
+
+h2{
+	margin-bottom: 20px;
+}
+
+a{
+	text-decoration: none;
+}
+
+.image3{
+	size:20px;
+}
